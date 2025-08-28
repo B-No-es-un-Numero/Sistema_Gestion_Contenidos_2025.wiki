@@ -24,3 +24,5 @@ Para este MVP, nos centraremos en :
 
 [Joaquín Romero](https://drive.google.com/drive/folders/1QmWs3NorrP9BGSCUAu-884mg2fyVlOLi?usp=drive_link)
 
+[Melina Bruvera](https://drive.google.com/drive/folders/1IGeHk60C4j6ILcM7MfCk_TYFNO0QI3Ho?usp=sharing)
+
