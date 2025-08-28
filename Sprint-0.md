@@ -20,3 +20,7 @@ Para este MVP, nos centraremos en :
 
 * Para mejor organización en este tópico, se generó un github project específico para el repositorio, donde se asignaron las issues pertinentes, así como los tiempos y condiciones de entrega en casos necesarios.
 
+### Capturas de pantalla de instalaciones:
+
+[Joaquín Romero](https://drive.google.com/drive/folders/1QmWs3NorrP9BGSCUAu-884mg2fyVlOLi?usp=drive_link)
+
