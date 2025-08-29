@@ -26,6 +26,7 @@ Para este MVP, nos centraremos en :
 
 [Melina Bruvera](https://drive.google.com/drive/folders/1IGeHk60C4j6ILcM7MfCk_TYFNO0QI3Ho?usp=sharing)
 
+[Guillermo Diván](https://github.com/Grupo-B-Proyecto-Integrador-I/Sistema_Gestion_Contenidos_2025/tree/develop/documentation/Divan-Screenshots)
 
 [Alvaro Galiño](https://drive.google.com/drive/folders/1oBO3O_cu7uCk2PYBdIZv-QsNc4VaR2Jy?usp=drive_link)
 
