@@ -30,3 +30,6 @@ Para este MVP, nos centraremos en :
 
 [Alvaro Galiño](https://drive.google.com/drive/folders/1oBO3O_cu7uCk2PYBdIZv-QsNc4VaR2Jy?usp=drive_link)
 
+[Gabriel Natale](https://drive.google.com/drive/folders/1op_tZqWNbUX85mXKTy8g8UsTKnDvueX7?usp=sharing)
+
+
