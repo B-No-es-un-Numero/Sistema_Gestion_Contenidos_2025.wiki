@@ -7,3 +7,4 @@ Para ver la estructura pensada para la página así como la distribución de res
 En la [Sprint 1](https://github.com/B-No-es-un-Numero/Sistema_Gestion_Contenidos_2025/wiki/Sprint-1), continuamos con el proyecto, avanzando los primeros wireframes, nuestros cvs individuales y el deploy [aquí](https://bnan.free.nf/)
 Para ver un video de presentación de la review, [aquí](https://drive.google.com/file/d/1qkkbwvlAc5Fr5wVgiiP5yGS58RLTdFXe/view?usp=sharing)
 
+Para finalizar, en la [Sprint 2](https://github.com/B-No-es-un-Numero/Sistema_Gestion_Contenidos_2025/wiki/Sprint-2), completamos la funcionalidad de la tienda virtual (woocommerce), desarrollamos las tecnologías con las cuales trabajamos y generamos posts con su correspondiente clasificación para presentar nuestros proyectos como empresa.
