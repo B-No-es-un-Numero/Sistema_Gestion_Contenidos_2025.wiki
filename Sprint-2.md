@@ -30,10 +30,10 @@ Documento: https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu6u-4G8PIA
 ---
 
 ## Registros de dailies de la sprint:
-- 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos.
+- 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos. <br/>
 _Bruvera, Melina:_  Creación de Categoría "experiencia" y tags de tecnologías. Creación de entrada n°1 a Experiencia, setteo de correspondiente categoría y tags.
 
-- 02/10/2025. _Diván, Guillermo:_ Modificación de menú y títulos principales para que estén en español. Setteo del lenguaje del sitio a español. Creación de entrada n°2 a Experiencia, setteo de correspondiente categoría y tags.
+- 02/10/2025. _Diván, Guillermo:_ Modificación de menú y títulos principales para que estén en español. Setteo del lenguaje del sitio a español. Creación de entrada n°2 a Experiencia, setteo de correspondiente categoría y tags. <br/>
 _Romero, Joaquín:_  Creación de entrada n°3 a Experiencia, setteo de correspondiente categoría y tags.
 
 ---
