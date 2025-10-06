@@ -51,3 +51,8 @@ Durante este sprint se completaron los objetivos planificados: se crearon las p�
 
 ## Sprint Retrospective
 El equipo destacó la efectiva división de tareas y la coordinación diaria, lo que permitió avanzar con eficiencia y aprovechar fortalezas individuales. Se identificó la necesidad de planificar con anticipación la tienda WooCommerce y la integración de la documentación ABP para evitar retrasos. La colaboración permitió un aprendizaje fluido de las herramientas.
+
+---
+## Entrega ABP
+Documento ABP:
+Poster: https://drive.google.com/file/d/1mbsPAQNROf-ePlCBqpBKjv0nRal3WHue/view?usp=drive_link
