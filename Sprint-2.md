@@ -27,7 +27,7 @@ Sprint #2
 ---
 
 ## Historias de usuario:
-En este (Documento)[https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu6u-4G8PIA4lEDdOL7naGFdw/edit?gid=1942538445#gid=1942538445] se puede ver el backlog con las correspondientes User Stories.
+En este [Documento](https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu6u-4G8PIA4lEDdOL7naGFdw/edit?gid=1942538445#gid=1942538445) se puede ver el backlog con las correspondientes User Stories.
 
 ---
 
