@@ -12,6 +12,8 @@ Sprint #2
   - Recepción de los requerimientos específicos del espacio curricular Sistemas de Gestión de Contenido.
   - División de tareas buscando eficiencia como equipo y aprovechando las fortalezas individuales, a la vez que se aprovechó la oportunidad de practicar aquellos aspectos nuevos y más desafiantes para cada integrante.
   - Recepción de correcciones a sprint 1.
+  - Se acordó que cada integrante es responsable de registrar sus avances diarios (daily report) en la wiki, así como el manejo de las issues asignadas.
+
 
 - Herramientas utilizadas:
   - **GitHub** → documentación y kanban del proyecto
