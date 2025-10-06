@@ -54,5 +54,5 @@ El equipo destacó la efectiva división de tareas y la coordinación diaria, lo
 
 ---
 ## Entrega ABP
-Documento ABP:
+Documento ABP: -
 Poster: https://drive.google.com/file/d/1mbsPAQNROf-ePlCBqpBKjv0nRal3WHue/view?usp=drive_link
