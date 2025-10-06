@@ -30,15 +30,19 @@ Documento: https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu6u-4G8PIA
 ---
 
 ## Registros de dailies de la sprint:
-- 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos. <br/>
+- 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos. Redacción del ABP. Revisión y actualización de Issues en Kanban y Backlog <br/>
 _Bruvera, Melina:_  Creación de Categoría "experiencia" y tags de tecnologías. Creación de entrada n°1 a Experiencia, setteo de correspondiente categoría y tags.
 
 - 02/10/2025. _Diván, Guillermo:_ Modificación de menú y títulos principales para que estén en español. Setteo del lenguaje del sitio a español. Creación de entrada n°2 a Experiencia, setteo de correspondiente categoría y tags. <br/>
 _Romero, Joaquín:_  Creación de entrada n°3 a Experiencia, setteo de correspondiente categoría y tags.
 
+- 06/10/2025. _Diván, Guillermo:_ Agregado y configuración de Plugin Flamingo para Contact Form 7 y verificación de correcto funcionamiento.
+
+- 07/10/2025. _Diván, Guillermo:_ Grabado y edición de video correspondiente a Sprint 2 review.
 ---
 
 ## Sprint Review
-
+Durante este sprint se completaron los objetivos planificados: se crearon las páginas de tecnologías con sus submenús, se implementó la categoría “Experiencia” y se publicaron 3 entradas de blog correctamente etiquetadas. Se configuraron plugins y ajustes técnicos del sitio, incluyendo idioma y formularios de contacto. El resultado final del sprint es un sitio web funcional con la sección de tecnologías y blog operativo, cumpliendo con lo previsto.
 
 ## Sprint Retrospective
+El equipo destacó la efectiva división de tareas y la coordinación diaria, lo que permitió avanzar con eficiencia y aprovechar fortalezas individuales. Se identificó la necesidad de planificar con anticipación la tienda WooCommerce y la integración de la documentación ABP para evitar retrasos. La colaboración permitió un aprendizaje fluido de las herramientas.
