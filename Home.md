@@ -9,4 +9,4 @@ Para ver un video de presentación de la review, [aquí](https://drive.google.co
 
 Para finalizar, en la [Sprint 2](https://github.com/B-No-es-un-Numero/Sistema_Gestion_Contenidos_2025/wiki/Sprint-2), completamos la funcionalidad de la tienda virtual (woocommerce), desarrollamos las tecnologías con las cuales trabajamos y generamos posts con su correspondiente clasificación para presentar nuestros proyectos como empresa.
 
-El informe ABP se encuentra disponible [aquí](https://docs.google.com/document/d/1R7S6Ml3T3M46EdcaGcrY2IMoK0-o5NEO)
+El informe ABP se encuentra disponible [aquí](https://docs.google.com/document/d/1R7S6Ml3T3M46EdcaGcrY2IMoK0-o5NEO) y el poster en CANVA, [aquí](https://drive.google.com/file/d/1mbsPAQNROf-ePlCBqpBKjv0nRal3WHue/view)
