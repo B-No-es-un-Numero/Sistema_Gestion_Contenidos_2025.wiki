@@ -33,14 +33,17 @@ En este [Documento](https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu
 
 ## Registros de dailies de la sprint:
 - 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos. Redacción del ABP. Revisión y actualización de Issues en Kanban y Backlog <br/>
-_Bruvera, Melina:_  Creación de Categoría "experiencia" y tags de tecnologías. Creación de entrada n°1 a Experiencia, setteo de correspondiente categoría y tags.
+_Bruvera, Melina:_ Creación de historias de usuario y tareas para el srint activo. Creación de Categoría "experiencia" y tags de tecnologías. Creación de entrada n°1 a Experiencia, setteo de correspondiente categoría y tags.
 
 - 02/10/2025. _Diván, Guillermo:_ Modificación de menú y títulos principales para que estén en español. Setteo del lenguaje del sitio a español. Creación de entrada n°2 a Experiencia, setteo de correspondiente categoría y tags. <br/>
 _Romero, Joaquín:_  Creación de entrada n°3 a Experiencia, setteo de correspondiente categoría y tags.
+_Bruvera, Melina:_ Revisión de los CV y modificación para que todos sigan el mismo formato. Centrado de titulos en pantalla HOME
 
 - 06/10/2025. _Diván, Guillermo:_ Agregado y configuración de Plugin Flamingo para Contact Form 7 y verificación de correcto funcionamiento.
+_Bruvera, Melina:_ Creación de poster con información del doc ABP. Verificación de correcto funcionamiento de la web.
 
 - 07/10/2025. _Diván, Guillermo:_ Grabado y edición de video correspondiente a Sprint 2 review.
+_Bruvera, Melina:_ Entrega del proyecto
 ---
 
 ## Sprint Review
