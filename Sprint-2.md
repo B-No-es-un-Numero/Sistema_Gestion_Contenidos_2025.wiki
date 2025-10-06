@@ -54,5 +54,4 @@ El equipo destacó la efectiva división de tareas y la coordinación diaria, lo
 
 ---
 ## Entrega ABP
-Documento ABP: -
-Poster: https://drive.google.com/file/d/1mbsPAQNROf-ePlCBqpBKjv0nRal3WHue/view?usp=drive_link
+El informe ABP se encuentra disponible [aquí](https://docs.google.com/document/d/1R7S6Ml3T3M46EdcaGcrY2IMoK0-o5NEO) y el poster en CANVA, [aquí](https://drive.google.com/file/d/1mbsPAQNROf-ePlCBqpBKjv0nRal3WHue/view)
