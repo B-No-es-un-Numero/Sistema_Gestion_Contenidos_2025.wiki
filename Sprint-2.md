@@ -35,6 +35,12 @@ En este [Documento](https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu
 - 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos. Redacción del ABP. Revisión y actualización de Issues en Kanban y Backlog <br/>
 _Bruvera, Melina:_ Creación de historias de usuario y tareas para el srint activo. Creación de Categoría "experiencia" y tags de tecnologías. Creación de entrada n°1 a Experiencia, setteo de correspondiente categoría y tags.
 
+-01/10/2025. _Romero, Joaquín:_ Se procedió con la instalación y configuración inicial de WooCommerce. Esta etapa abarcó la definición de los ajustes generales de la tienda.
+Como parte de la estructura esencial, se crearon y asignaron las páginas fundamentales para el flujo de compra: la página 'Shop' (para mostrar el catálogo completo de productos) y la página 'Carrito' (para gestionar los artículos antes del checkout). 
+Finalmente, se realizó la carga inicial de productos, incorporando la primera tanda del inventario con sus respectivos atributos, descripciones e imágenes.
+
+-02/10/2025. _Romero, Joaquín:_ Se redactó, formateó y publicó un post detallado sobre un proyecto realizado. El objetivo fue documentar el proceso, los desafíos superados y los resultados finales del proyecto para su difusión y archivo.
+
 - 02/10/2025. _Diván, Guillermo:_ Modificación de menú y títulos principales para que estén en español. Setteo del lenguaje del sitio a español. Creación de entrada n°2 a Experiencia, setteo de correspondiente categoría y tags. <br/>
 _Romero, Joaquín:_  Creación de entrada n°3 a Experiencia, setteo de correspondiente categoría y tags.
 _Bruvera, Melina:_ Revisión de los CV y modificación para que todos sigan el mismo formato. Centrado de titulos en pantalla HOME
