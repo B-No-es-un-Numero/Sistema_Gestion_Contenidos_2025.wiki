@@ -32,8 +32,11 @@ En este [Documento](https://docs.google.com/spreadsheets/d/1h9jGe-nvCEWaSIqQ6DLu
 ---
 
 ## Registros de dailies de la sprint:
+- 25/09/2025. _Natale, Gabriel:_ Tecnologías, creación del submenú y agregado de las tecnologías utilizadas por la organizacón. Agregado de foto de integrante en el home.
+
 - 30/09/2025. _Diván, Guillermo:_ Páginas de tecnologías, agregado de texto explicativo y ejemplos. Redacción del ABP. Revisión y actualización de Issues en Kanban y Backlog <br/>
 _Bruvera, Melina:_ Creación de historias de usuario y tareas para el srint activo. Creación de Categoría "experiencia" y tags de tecnologías. Creación de entrada n°1 a Experiencia, setteo de correspondiente categoría y tags.
+_Natale, Gabriel:_ Ajuste y edición de las imagenes de tecnologías.
 
 - 01/10/2025. _Romero, Joaquín:_ Se procedió con la instalación y configuración inicial de WooCommerce. Esta etapa abarcó la definición de los ajustes generales de la tienda.
 Como parte de la estructura esencial, se crearon y asignaron las páginas fundamentales para el flujo de compra: la página 'Shop' (para mostrar el catálogo completo de productos) y la página 'Carrito' (para gestionar los artículos antes del checkout). 
@@ -46,6 +49,7 @@ _Bruvera, Melina:_ Revisión de los CV y modificación para que todos sigan el m
 - 06/10/2025. _Diván, Guillermo:_ Agregado y configuración de Plugin Flamingo para Contact Form 7 y verificación de correcto funcionamiento. Creación de página de "Políticas de privacidad" y redirección desde menú principal y footer. Modificación de slugs en inglés. <br/>
 _Bruvera, Melina:_ Creación de poster con información del doc ABP. Verificación de correcto funcionamiento de la web.
 _Galiño, Álvaro:_ Se ejecutó una verificación de las Historias de Usuario. Se validó el correcto funcionamiento y accesibilidad de la Tienda (WooCommerce), confirmando la visualización completa y sin errores de productos, precios e imágenes. Se verificó el filtrado del Blog por Etiquetas, asegurando que el tag muestre solo las entradas de tecnología relevantes. Se actualizó la sección del equipo en HOME y QUIENES SOMOS, garantizando fotos y nombres de todos los integrantes, y se implementó el link directo a sus CVs.
+_Natale, Gabriel:_ Revisión final del blog para su correspondiente entrega.
 
 - 07/10/2025. _Diván, Guillermo:_ Grabado y edición de video correspondiente a Sprint 2 review.<br/>
 _Bruvera, Melina:_ Entrega del proyecto
