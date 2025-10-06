@@ -39,16 +39,14 @@ _Bruvera, Melina:_ Creación de historias de usuario y tareas para el srint acti
 Como parte de la estructura esencial, se crearon y asignaron las páginas fundamentales para el flujo de compra: la página 'Shop' (para mostrar el catálogo completo de productos) y la página 'Carrito' (para gestionar los artículos antes del checkout). 
 Finalmente, se realizó la carga inicial de productos, incorporando la primera tanda del inventario con sus respectivos atributos, descripciones e imágenes.
 
-- 02/10/2025. _Romero, Joaquín:_ Se redactó, formateó y publicó un post detallado sobre un proyecto realizado. El objetivo fue documentar el proceso, los desafíos superados y los resultados finales del proyecto para su difusión y archivo.
-
 - 02/10/2025. _Diván, Guillermo:_ Modificación de menú y títulos principales para que estén en español. Setteo del lenguaje del sitio a español. Creación de entrada n°2 a Experiencia, setteo de correspondiente categoría y tags. <br/>
-_Romero, Joaquín:_  Creación de entrada n°3 a Experiencia, setteo de correspondiente categoría y tags.
+_Romero, Joaquín:_  Se redactó, formateó y publicó un post detallado sobre un proyecto realizado. El objetivo fue documentar el proceso, los desafíos superados y los resultados finales del proyecto para su difusión y archivo.<br/>
 _Bruvera, Melina:_ Revisión de los CV y modificación para que todos sigan el mismo formato. Centrado de titulos en pantalla HOME
 
-- 06/10/2025. _Diván, Guillermo:_ Agregado y configuración de Plugin Flamingo para Contact Form 7 y verificación de correcto funcionamiento.
+- 06/10/2025. _Diván, Guillermo:_ Agregado y configuración de Plugin Flamingo para Contact Form 7 y verificación de correcto funcionamiento. Creación de página de "Políticas de privacidad" y redirección desde menú principal y footer. Modificación de slugs en inglés. <br/>
 _Bruvera, Melina:_ Creación de poster con información del doc ABP. Verificación de correcto funcionamiento de la web.
 
-- 07/10/2025. _Diván, Guillermo:_ Grabado y edición de video correspondiente a Sprint 2 review.
+- 07/10/2025. _Diván, Guillermo:_ Grabado y edición de video correspondiente a Sprint 2 review.<br/>
 _Bruvera, Melina:_ Entrega del proyecto
 ---
 
