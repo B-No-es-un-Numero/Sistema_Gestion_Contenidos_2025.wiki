@@ -48,7 +48,7 @@ _Bruvera, Melina:_ Revisión de los CV y modificación para que todos sigan el m
 
 - 06/10/2025. _Diván, Guillermo:_ Agregado y configuración de Plugin Flamingo para Contact Form 7 y verificación de correcto funcionamiento. Creación de página de "Políticas de privacidad" y redirección desde menú principal y footer. Modificación de slugs en inglés. <br/>
 _Bruvera, Melina:_ Creación de poster con información del doc ABP. Verificación de correcto funcionamiento de la web.
-_Galiño, Álvaro:_ Se ejecutó una verificación de las Historias de Usuario. Se validó el correcto funcionamiento y accesibilidad de la Tienda (WooCommerce), confirmando la visualización completa y sin errores de productos, precios e imágenes. Se verificó el filtrado del Blog por Etiquetas, asegurando que el tag muestre solo las entradas de tecnología relevantes. Se actualizó la sección del equipo en HOME y QUIENES SOMOS, garantizando fotos y nombres de todos los integrantes, y se implementó el link directo a sus CVs.<br/>
+_Galiño, Álvaro:_ Se ejecutó una verificación de las Historias de Usuario. Se validó el correcto funcionamiento y accesibilidad de la Tienda (WooCommerce), confirmando la visualización completa y sin errores de productos, precios e imágenes. Se verificó el filtrado del Blog por Etiquetas, asegurando que el tag muestre solo las entradas de tecnología relevantes. Se actualizó la sección del equipo en HOME y QUIENES SOMOS, garantizando fotos y nombres de todos los integrantes.<br/>
 _Natale, Gabriel:_ Revisión final del blog para su correspondiente entrega.
 
 - 07/10/2025. _Diván, Guillermo:_ Grabado y edición de video correspondiente a Sprint 2 review.<br/>
@@ -57,6 +57,7 @@ _Bruvera, Melina:_ Entrega del proyecto
 
 ## Sprint Review
 Durante este sprint se completaron los objetivos planificados: se crearon las páginas de tecnologías con sus submenús, se implementó la categoría “Experiencia” y se publicaron 3 entradas de blog correctamente etiquetadas. Se configuraron plugins y ajustes técnicos del sitio, incluyendo idioma y formularios de contacto. El resultado final del sprint es un sitio web funcional con la sección de tecnologías y blog operativo, cumpliendo con lo previsto.
+[Video de la review](https://drive.google.com/file/d/18edKjkBPHkJ08NFgVfFQ-w7PqZn0KSlG/view?usp=sharing)
 
 ## Sprint Retrospective
 El equipo destacó la efectiva división de tareas y la coordinación diaria, lo que permitió avanzar con eficiencia y aprovechar fortalezas individuales. Se identificó la necesidad de planificar con anticipación la tienda WooCommerce y la integración de la documentación ABP para evitar retrasos. La colaboración permitió un aprendizaje fluido de las herramientas.
